@@ -30,7 +30,7 @@ public class App {
 
         System.out.println(
                 "\n\n\n\n--------------YOUR ORDER----------------\n" +
-                qty + "x " +item + " ......... " + price + currency +
+                qty + "x " + item + " ......... " + price + currency +
                 "\n\nTOTAL: " + total
                 );
         scanner.close();
